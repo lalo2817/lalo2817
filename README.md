@@ -1,4 +1,12 @@
-## Hi there 👋
+
+
+
+<img width="1376" height="768" alt="Gemini_Generated_Image_mfuwzkmfuwzkmfuw" src="https://github.com/user-attachments/assets/818b3d82-e034-44b1-8201-85298b2e256f" />
+
+## ¡Hola! Soy Carlos Rojas
+
+
+Siempre con ganas de aprender cosas nuevas: me llama mucho la atención el desarrollo web, crear programas y adquirir habilidades en el mundo de los videojuegos. Fanático de los videojuegos y el fútbol.
 
 <!--
 **lalo2817/lalo2817** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
